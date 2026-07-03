@@ -14,6 +14,13 @@ This script evaluates compliance across three core areas of the **CompTIA Securi
 ## 🚀 How It Works
 The script utilizes native PowerShell cmdlets to securely query the operating system without requiring third-party software dependencies.
 
+## 🛠️ Prerequisites & Execution
+To execute this audit baseline tool, open a PowerShell terminal with administrative privileges and run:
+
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process
+.\security_audit.ps1
+
 ### Output Example:
 ```text
 ==============================================
